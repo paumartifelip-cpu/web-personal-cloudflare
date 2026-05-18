@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pau Martí Felip · Profesor & Divulgador de IA</title>
+  <meta name="description" content="Pau Martí Felip — Profesor y divulgador de Inteligencia Artificial. Viajo por el mundo dando conferencias sobre IA y enseño a personas y empresas a usar la IA para ganar más y vivir con mayor libertad." />
+  <meta name="keywords" content="Pau Martí Felip, inteligencia artificial, IA, profesor IA, conferencias IA, automatización, comunidad skool" />
+  <meta property="og:title" content="Pau Martí Felip · Profesor & Divulgador de IA" />
+  <meta property="og:description" content="Viajo por el mundo dando conferencias sobre IA. Aquí te enseño exactamente cómo hacerlo tú." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav id="navbar" class="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">PMF<span class="dot">.</span></a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about" class="nav-link">Sobre mí</a></li>
+        <li><a href="#services" class="nav-link">Servicios</a></li>
+        <li><a href="#experience" class="nav-link">Experiencia</a></li>
+        <li><a href="#contact" class="nav-link">Contacto</a></li>
+      </ul>
+      <button class="nav-cta" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Contáctame</button>
+      <button class="hamburger" id="hamburger" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section id="hero" class="hero">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-orb orb-1"></div>
+    <div class="hero-orb orb-2"></div>
+    <div class="hero-orb orb-3"></div>
+    <div class="hero-content">
+      <div class="hero-badge" id="hero-badge">
+        <span class="badge-dot"></span>
+        Disponible para colaboraciones
+      </div>
+      <div class="hero-avatar-wrap">
+        <img src="avatar.png" alt="Pau Martí Felip" class="hero-avatar" id="hero-avatar" />
+        <div class="avatar-ring"></div>
+      </div>
+      <h1 class="hero-title" id="hero-title">
+        <span class="name-highlight">Pau Martí Felip</span>
+      </h1>
+      <p class="hero-role" id="hero-role">Profesor & Divulgador de <span class="gradient-text">Inteligencia Artificial</span></p>
+      <p class="hero-tagline" id="hero-tagline">
+        Viajo por el mundo dando conferencias sobre IA.<br />
+        Aquí te enseño exactamente cómo hacerlo tú.
+      </p>
+      <div class="hero-location">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+        Andorra la Vieja, Andorra
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-number" data-target="800">0</span><span class="stat-plus">+</span>
+          <span class="stat-label">Alumnos en comunidad</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-number" data-target="13">0</span><span class="stat-plus">+</span>
+          <span class="stat-label">Años creando contenido</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-number" data-target="10">0</span><span class="stat-plus">+</span>
+          <span class="stat-label">Instituciones educativas</span>
+        </div>
+      </div>
+      <div class="hero-ctas">
+        <a href="https://www.skool.com/iaparavivirmejor" target="_blank" rel="noopener" class="btn btn-primary" id="btn-skool">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+          Únete a la Comunidad
+        </a>
+        <a href="#contact" class="btn btn-secondary" id="btn-contact-hero">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+          Contáctame
+        </a>
+      </div>
+      <div class="social-strip">
+        <a href="https://www.linkedin.com/in/paumartifelip" target="_blank" rel="noopener" class="social-icon" id="social-linkedin" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+        </a>
+        <a href="https://www.skool.com/iaparavivirmejor" target="_blank" rel="noopener" class="social-icon" id="social-skool" aria-label="Skool">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 14.5v-9l6 4.5-6 4.5z"/></svg>
+        </a>
+        <a href="https://youtube.com" target="_blank" rel="noopener" class="social-icon" id="social-youtube" aria-label="YouTube">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.95A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58zM9.75 15.02V8.98L15.5 12l-5.75 3.02z"/></svg>
+        </a>
+        <a href="mailto:paumartifelip@gmail.com" class="social-icon" id="social-email" aria-label="Email">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span>Descubre más</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about" class="section about-section">
+    <div class="container">
+      <div class="section-label">Sobre mí</div>
+      <h2 class="section-title">De la tecnología <span class="gradient-text">a la libertad</span></h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>Pau Martí Felip es <strong>profesor y divulgador de Inteligencia Artificial</strong> que enseña a personas y empresas a utilizar la IA para <strong>ganar más y trabajar con mayor libertad</strong>.</p>
+          <p>Ha formado a <strong>miles de profesionales en Europa y Latinoamérica</strong>, mostrando paso a paso cómo aplicar herramientas de inteligencia artificial en el día a día para emprender, automatizar procesos y crear nuevas oportunidades de negocio.</p>
+          <p>En sus sesiones combina <strong>demostraciones en vivo, ejemplos reales y experimentos con herramientas de IA</strong> que permiten a los asistentes ver en minutos lo que antes parecía reservado a expertos.</p>
+          <p>Mientras comparte su conocimiento, <strong>viaja por el mundo intercambiando formación en IA por alojamiento</strong> en casas, hostales y hoteles, demostrando en primera persona cómo la tecnología puede abrir nuevas formas de vivir y trabajar.</p>
+          <p>Su trabajo ha sido <strong>destacado en medios de comunicación de España y Latinoamérica</strong>, donde explica cómo la inteligencia artificial está transformando la manera en que las personas crean, emprenden y generan ingresos.</p>
+        </div>
+        <div class="about-skills">
+          <h3 class="skills-title">Aptitudes clave</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Desarrollo de Comunidad</span>
+            <span class="skill-tag">Formación B2B</span>
+            <span class="skill-tag">Desarrollo Empresarial</span>
+            <span class="skill-tag">Prompt Engineering</span>
+            <span class="skill-tag">Automatización con IA</span>
+            <span class="skill-tag">N8N</span>
+            <span class="skill-tag">Conferencias & Ponencias</span>
+            <span class="skill-tag">Creación de Contenido</span>
+            <span class="skill-tag">Consultoría IA</span>
+          </div>
+          <h3 class="skills-title" style="margin-top:2rem;">Formación destacada</h3>
+          <ul class="cert-list">
+            <li>🎓 Comunicación Audiovisual — UAB</li>
+            <li>🤖 Aspectos básicos del aprendizaje automático</li>
+            <li>📖 Comunicar ideas mediante historias y diseño</li>
+            <li>⚡ Productividad Personal 40h</li>
+            <li>🎭 Formación Teatral</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES ===== -->
+  <section id="services" class="section services-section">
+    <div class="container">
+      <div class="section-label">Lo que hago</div>
+      <h2 class="section-title">Servicios & <span class="gradient-text">Proyectos</span></h2>
+      <div class="services-grid">
+
+        <div class="service-card featured" id="svc-academia">
+          <div class="service-icon">🚀</div>
+          <div class="service-tag">Fundador</div>
+          <h3>Academia IA para Vivir Mejor</h3>
+          <p>Transformo a personas sin conocimientos técnicos en perfiles capaces de usar la IA para generar ingresos y diseñar un estilo de vida más libre. <strong>+800 alumnos</strong> en la comunidad Skool.</p>
+          <a href="https://www.skool.com/iaparavivirmejor" target="_blank" rel="noopener" class="service-link" id="svc-academia-link">Únete ahora →</a>
+        </div>
+
+        <div class="service-card" id="svc-conferencias">
+          <div class="service-icon">🎤</div>
+          <div class="service-tag">Conferenciante</div>
+          <h3>Conferencias sobre IA</h3>
+          <p>Doy conferencias y talleres en universidades, empresas y eventos por Europa y Latinoamérica. Simplifico la IA más avanzada de forma accesible y aplicable desde el primer día.</p>
+          <a href="#contact" class="service-link" id="svc-conf-link">Solicitar conferencia →</a>
+        </div>
+
+        <div class="service-card" id="svc-roam">
+          <div class="service-icon">🏨</div>
+          <div class="service-tag">Fundador — Roam</div>
+          <h3>IA para Hoteles</h3>
+          <p>Transformo hoteles en negocios más eficientes y rentables implementando herramientas de IA avanzadas, a cambio de colaboración en hospedaje. Un modelo innovador de intercambio de valor.</p>
+          <a href="#contact" class="service-link" id="svc-roam-link">Colaborar →</a>
+        </div>
+
+        <div class="service-card" id="svc-sit">
+          <div class="service-icon">🏢</div>
+          <div class="service-tag">Co-Fundador — SIT Learning</div>
+          <h3>Formación IA para Empresas</h3>
+          <p>Formamos a empresas para integrar la inteligencia artificial en sus procesos, aumentando su productividad, reduciendo costes y generando ventaja competitiva.</p>
+          <a href="#contact" class="service-link" id="svc-sit-link">Solicitar formación →</a>
+        </div>
+
+        <div class="service-card" id="svc-youtube">
+          <div class="service-icon">📺</div>
+          <div class="service-tag">Creador de Contenido</div>
+          <h3>Canal de YouTube</h3>
+          <p>Enseño a cualquier persona a dominar las herramientas de IA más avanzadas del mundo de forma simple, práctica y aplicable desde el primer día. Más de 13 años creando contenido.</p>
+          <a href="https://youtube.com" target="_blank" rel="noopener" class="service-link" id="svc-yt-link">Ver canal →</a>
+        </div>
+
+        <div class="service-card" id="svc-consulting">
+          <div class="service-icon">💡</div>
+          <div class="service-tag">Consultoría</div>
+          <h3>Consultoría IA Empresarial</h3>
+          <p>Ayudo a empresas a aplicar IA en su operativa diaria para generar más ingresos, optimizar procesos y mejorar su competitividad. Experiencia en entornos B2B y grandes organizaciones.</p>
+          <a href="#contact" class="service-link" id="svc-consulting-link">Contactar →</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EXPERIENCE ===== -->
+  <section id="experience" class="section experience-section">
+    <div class="container">
+      <div class="section-label">Trayectoria</div>
+      <h2 class="section-title">Donde he <span class="gradient-text">enseñado</span></h2>
+      <div class="timeline">
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-year">2025 – Presente</span>
+            <h4>Universitat Pompeu Fabra</h4>
+            <p>Profesor de IA y Automatizaciones · Barcelona</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-year">2025 – Presente</span>
+            <h4>LABASAD – Barcelona School of Arts and Design</h4>
+            <p>Profesor de Inteligencia Artificial</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-year">2025 – Presente</span>
+            <h4>Conquer Blocks</h4>
+            <p>Profesor de IA · Herramientas: N8N, Lovable</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-year">2025 – Presente</span>
+            <h4>Revolutia.ai & Evolve</h4>
+            <p>Profesor de Inteligencia Artificial</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-year">2025</span>
+            <h4>RTVE Instituto</h4>
+            <p>Profesor de Inteligencia Artificial · Barcelona</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-year">2024 – 2025</span>
+            <h4>Learning Heroes</h4>
+            <p>Profesor de Inteligencia Artificial · Andorra</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-year">2022 – 2024</span>
+            <h4>Raona</h4>
+            <p>Responsable de IA · Prompt Engineer · Product Owner · Sant Joan Despí</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-year">2013 – Presente</span>
+            <h4>YouTube</h4>
+            <p>Creador de contenido sobre IA · +13 años</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact" class="section contact-section">
+    <div class="container">
+      <div class="section-label">Hablemos</div>
+      <h2 class="section-title">¿Listo para usar <span class="gradient-text">la IA</span>?</h2>
+      <p class="contact-intro">Si quieres que dé una conferencia, forme a tu equipo o simplemente hablar sobre IA, escríbeme. Respondo personalmente.</p>
+      <div class="contact-grid">
+        <a href="mailto:paumartifelip@gmail.com" class="contact-card" id="contact-email">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </div>
+          <span class="contact-label">Email</span>
+          <span class="contact-value">paumartifelip@gmail.com</span>
+        </a>
+        <a href="tel:+34601108311" class="contact-card" id="contact-phone">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.42 2 2 0 0 1 3.6 1.25h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.83a16 16 0 0 0 6 6l.94-.94a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21.72 16.92z"/></svg>
+          </div>
+          <span class="contact-label">Teléfono</span>
+          <span class="contact-value">601 108 311</span>
+        </a>
+        <a href="https://www.linkedin.com/in/paumartifelip" target="_blank" rel="noopener" class="contact-card" id="contact-linkedin">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          </div>
+          <span class="contact-label">LinkedIn</span>
+          <span class="contact-value">paumartifelip</span>
+        </a>
+        <a href="https://www.skool.com/iaparavivirmejor" target="_blank" rel="noopener" class="contact-card" id="contact-skool">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 14.5v-9l6 4.5-6 4.5z"/></svg>
+          </div>
+          <span class="contact-label">Comunidad Skool</span>
+          <span class="contact-value">IA para Vivir Mejor</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">© 2025 Pau Martí Felip · Andorra la Vieja, Andorra</p>
+      <div class="footer-links">
+        <a href="https://www.linkedin.com/in/paumartifelip" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://www.skool.com/iaparavivirmejor" target="_blank" rel="noopener">Skool</a>
+        <a href="mailto:paumartifelip@gmail.com">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
